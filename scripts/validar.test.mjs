@@ -1,4 +1,4 @@
-// Testes do validador de conteúdo. Rodar com: node --test scripts/
+// Testes do validador de conteúdo. Rodar com: node --test "scripts/*.test.mjs" (ou npm test)
 import assert from 'node:assert/strict'
 import { spawnSync } from 'node:child_process'
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs'
@@ -44,7 +44,7 @@ function mapa(unidades = [unidade()]) {
   }
 }
 
-function aula({ id = '1.1', tituloEn = 'First Call: Language Exchange', marcos = ['m1', 'm2', 'm3', 'm4'], secoes = SECOES, semReached = null, primeira = null } = {}) {
+function aula({ id = '1.1', tituloEn = 'First Call: Language Exchange', marcos = ['m1', 'm2', 'm3', 'm4'], secoes = SECOES, semReached = null, primeira = null, palavras = PALAVRAS } = {}) {
   const linhas = [primeira ?? `# ${id} · ${tituloEn}`, '', '**Goal:** Get to know Sam.', '']
   for (const s of secoes) {
     linhas.push(`## ${s}`, '')
@@ -55,7 +55,7 @@ function aula({ id = '1.1', tituloEn = 'First Call: Language Exchange', marcos =
         linhas.push('')
       }
     } else if (s === 'Keywords') {
-      linhas.push(PALAVRAS.map((p) => `- ${p}`).join('\n'), '')
+      linhas.push(palavras.map((p) => `- **${p}**: "An example with ${p}."`).join('\n'), '')
     } else {
       linhas.push(`Text for ${s}.`, '')
     }
@@ -172,8 +172,19 @@ test('sem "**Goal:**" logo depois do título falha', () => {
 })
 
 test('palavra do mapa que não aparece em ## Keywords falha', () => {
-  const r = rodar({ aulas: { '1.1': aula().replace('- red-eye', '- overnight flight') } })
+  const r = rodar({ aulas: { '1.1': aula().replace('- **red-eye**', '- **overnight flight**') } })
   assert.ok(algumErro(r, 'red-eye', 'Keywords'), r.erros.join(' | '))
+})
+
+test('## Keywords confere item por item ("- **termo**"), não por trecho', () => {
+  const comZip = PALAVRAS.map((p) => (p === 'layover' ? 'zip' : p))
+  const m = mapa([unidade({ palavras: comZip.map((termo) => ({ termo, definicao: 'x' })) })])
+  const zipper = rodar({ m, aulas: { '1.1': aula({ palavras: comZip.map((p) => (p === 'zip' ? 'zipper' : p)) }) } })
+  assert.ok(algumErro(zipper, '"zip"', 'Keywords'), zipper.erros.join(' | '))
+  const solta = rodar({ aulas: { '1.1': aula().replace('- **red-eye**: "An example with red-eye."', '- Take the red-eye home.') } })
+  assert.ok(algumErro(solta, 'red-eye', 'Keywords'), solta.erros.join(' | '))
+  const ok = rodar({ m, aulas: { '1.1': aula({ palavras: comZip }) } })
+  assert.deepEqual(ok.erros, [])
 })
 
 test('aula em aulas/ que não está no mapa falha', () => {

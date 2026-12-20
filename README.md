@@ -7,7 +7,7 @@ São 28 aulas em 7 módulos, do primeiro papo ao podcast final. O progresso e o 
 ## Para quem é
 
 - Quem já entende inglês (por volta do B2) e trava na hora de falar.
-- Quem tem um plano pago do Claude (Pro ou Max): a trilha usa um conector personalizado, garantido nesses planos.
+- Quem tem um plano pago do Claude (Pro, Max, Ultra ou um plano de equipe, Team ou Enterprise): a trilha usa um conector personalizado, disponível nesses planos. Em Team e Enterprise, crie o conector como pessoal, não para a organização inteira, porque o token é só seu.
 - Quem recebeu um convite: o acesso ao site é só por convite.
 
 ## Como funciona uma aula
@@ -26,11 +26,13 @@ A configuração se faz uma vez, no computador; as aulas, no celular.
 1. **No site.** Entre em [trilha-aprofundamento.vercel.app](https://trilha-aprofundamento.vercel.app) com o seu convite, abra a trilha Inglês e vá à aba **Comece aqui**. Lá estão o seu token (pessoal, como uma senha), a URL do conector e o texto das instruções.
 2. **Crie um Projeto.** Em [claude.ai](https://claude.ai), pelo computador, crie um Projeto, por exemplo "English Conversation".
 3. **Cole as instruções.** Nas instruções do Projeto, cole o bloco do arquivo [`INSTRUCOES-DO-PROJETO.md`](INSTRUCOES-DO-PROJETO.md) (o mesmo da aba Comece aqui), só o que está entre as linhas `inicio` e `fim`.
-4. **Adicione este repositório ao conhecimento do Projeto** (opcional, recomendado). No conhecimento do Projeto: **+** → **GitHub** → este repositório → selecione as pastas `tutor/` e `aulas/` → **Add files**. É a reserva para a aula seguir se o conector falhar.
+4. **Adicione este repositório ao conhecimento do Projeto** (opcional, recomendado). Antes, conecte a sua conta do GitHub ao Claude; e isso só funciona em Projeto privado (o padrão). No conhecimento do Projeto: **+** → **GitHub** → este repositório → selecione as pastas `tutor/` e `aulas/` → **Add files**. É a reserva para a aula seguir se o conector falhar.
 5. **Adicione o conector.** Em [claude.ai/customize/connectors](https://claude.ai/customize/connectors): **Add** → **Add custom connector**.
    - URL: `https://trilha-aprofundamento.vercel.app/api/mcp`
    - Nome: algo como `Trilha Ingles`.
-   - Autenticação: **API key**, enviada como `Authorization: Bearer`. Cole só o token, sem a palavra Bearer.
+   - Autenticação, de um destes dois jeitos:
+     - **API key**, enviada como `Authorization: Bearer`: cole só o token; o prefixo `Bearer` é posto sozinho.
+     - **Request headers**: cabeçalho `Authorization`, valor `Bearer <seu token>` (aqui você digita a palavra `Bearer`, um espaço e o token).
    - **Add** e depois **Connect**.
 
    Depois de adicionado, não dá para trocar o token: se precisar, remova o conector e adicione de novo.
@@ -109,7 +111,7 @@ Nunca a conversa inteira. A transcrição fica só no seu histórico do Claude. 
 ## Para quem mantém
 
 - `trilha/mapa.json`: módulos e aulas, lido pelo site.
-- `aulas/<id>.md`: o roteiro de cada aula, em inglês, com seções fixas.
+- `aulas/<id>.md`: o roteiro de cada aula, em inglês, com seções fixas; em `## Keywords`, uma linha `- **termo**: …` para cada palavra do mapa, com o termo igual ao do mapa.
 - `tutor/GUIA-DO-TUTOR.md`: como o Claude conduz toda aula.
 - `node scripts/validar.mjs` confere o mapa e as aulas contra o formato (`--parcial` aceita aula ainda não escrita). Os testes do validador rodam com `node --test "scripts/*.test.mjs"` (ou `npm test`).
 

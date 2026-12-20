@@ -131,9 +131,14 @@ export function validarAula(conteudo, u) {
 
   const chave = lista.find((s) => s.titulo === 'Keywords')
   if (chave) {
-    const corpo = chave.linhas.join('\n').toLowerCase()
+    // Cada palavra é um item "- **termo**: …"; o termo em negrito tem de ser igual ao do mapa (sem caixa).
+    const itens = new Set()
+    for (const linha of chave.linhas) {
+      const m = /^\s*[-*] \*\*(.+?)\*\*/.exec(linha)
+      if (m) itens.add(m[1].trim().toLowerCase())
+    }
     for (const p of u.palavras) {
-      if (!corpo.includes(p.termo.toLowerCase())) erros.push(`${arq}: palavra do mapa "${p.termo}" não aparece em "## Keywords"`)
+      if (!itens.has(p.termo.trim().toLowerCase())) erros.push(`${arq}: palavra do mapa "${p.termo}" sem item "- **${p.termo}**" em "## Keywords"`)
     }
   }
 
