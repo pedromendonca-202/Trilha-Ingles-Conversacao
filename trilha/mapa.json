@@ -1595,7 +1595,7 @@
       "id": "5.2",
       "modulo": 5,
       "titulo": "Entrevista comportamental",
-      "titulo_en": "Behavioral Interview (STAR)",
+      "titulo_en": "Behavioural Interview (STAR)",
       "arquivo": "aulas/5.2.md",
       "objetivo": "Responder a perguntas comportamentais com histórias reais no formato STAR, com a sua ação em primeiro plano e resultados em números.",
       "cenario": "Videochamada com David Mensah, gerente do time na Northwind. Ele é simpático, mas cava com perguntas de seguimento e não aceita resposta genérica.",
@@ -1635,8 +1635,8 @@
           "definicao": "the date or time something must be done by (prazo)"
         },
         {
-          "termo": "prioritise",
-          "definicao": "to decide what comes first; Canadian and British spelling (priorizar)"
+          "termo": "prioritize",
+          "definicao": "to decide what comes first; British spelling: prioritise (priorizar)"
         },
         {
           "termo": "escalate",
