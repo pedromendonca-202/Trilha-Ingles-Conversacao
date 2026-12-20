@@ -1,0 +1,2489 @@
+{
+  "trilha": "ingles",
+  "titulo": "Inglês: conversação",
+  "descricao": "Conversas de ~30 minutos por voz com o Claude, em cenas reais do dia a dia, viagens, entrevistas e trabalho. Para quem já entende inglês e quer destravar a fala.",
+  "modulos": [
+    {
+      "numero": 1,
+      "titulo": "Começo"
+    },
+    {
+      "numero": 2,
+      "titulo": "Dia a dia"
+    },
+    {
+      "numero": 3,
+      "titulo": "Viagens"
+    },
+    {
+      "numero": 4,
+      "titulo": "Social e opinião"
+    },
+    {
+      "numero": 5,
+      "titulo": "Entrevista de emprego"
+    },
+    {
+      "numero": 6,
+      "titulo": "Trabalho"
+    },
+    {
+      "numero": 7,
+      "titulo": "Fechamento"
+    }
+  ],
+  "unidades": [
+    {
+      "id": "1.1",
+      "modulo": 1,
+      "titulo": "Primeira conversa: parceiro de intercâmbio",
+      "titulo_en": "First Call: Language Exchange",
+      "arquivo": "aulas/1.1.md",
+      "objetivo": "Apresentar-se, contar a rotina, uma história, uma opinião e um sonho, e fazer perguntas de volta numa conversa descontraída.",
+      "cenario": "Primeira chamada num app de intercâmbio de idiomas com Sam Whitaker, enfermeiro de Manchester que vai passar três meses em Salvador. Vinte minutos em inglês, sem nota.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Apresentação"
+        },
+        {
+          "id": "m2",
+          "titulo": "Rotina no presente"
+        },
+        {
+          "id": "m3",
+          "titulo": "Narrativa no passado"
+        },
+        {
+          "id": "m4",
+          "titulo": "Opinião com razão"
+        },
+        {
+          "id": "m5",
+          "titulo": "Hipótese"
+        },
+        {
+          "id": "m6",
+          "titulo": "Iniciativa"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "I'm based in",
+          "definicao": "where you live or work from, at least for now (eu moro em, trabalho de)"
+        },
+        {
+          "termo": "day-to-day",
+          "definicao": "ordinary, happening every day (do dia a dia)"
+        },
+        {
+          "termo": "get into",
+          "definicao": "to start doing or liking something, as in \"get into nursing\" (entrar em, começar a curtir)"
+        },
+        {
+          "termo": "to be honest",
+          "definicao": "said before a frank opinion (para ser sincero)"
+        },
+        {
+          "termo": "it depends",
+          "definicao": "the answer changes with the situation (depende)"
+        },
+        {
+          "termo": "worth it",
+          "definicao": "good enough to justify the effort or cost (vale a pena)"
+        },
+        {
+          "termo": "I've always wanted to",
+          "definicao": "introduces a long-held wish (eu sempre quis)"
+        },
+        {
+          "termo": "it's a long story",
+          "definicao": "there is a lot behind it; opens or politely skips a story (é uma longa história)"
+        },
+        {
+          "termo": "looking forward to",
+          "definicao": "excited about something coming; followed by a noun or -ing (ansioso por)"
+        },
+        {
+          "termo": "by the way",
+          "definicao": "introduces a side comment or a new topic (aliás, a propósito)"
+        },
+        {
+          "termo": "it's kind of like",
+          "definicao": "introduces a loose comparison to explain something (é tipo, é meio parecido com)"
+        }
+      ]
+    },
+    {
+      "id": "2.1",
+      "modulo": 2,
+      "titulo": "O vizinho e o pacote trocado",
+      "titulo_en": "The Package Mix-up",
+      "arquivo": "aulas/2.1.md",
+      "objetivo": "Agradecer, causar boa impressão numa primeira conversa com uma vizinha, pedir dicas do bairro e encerrar com educação.",
+      "cenario": "Primeira semana num prédio antigo do Annex, em Toronto. Linda Kowalski, professora aposentada do 3B, bate à sua porta com um pacote seu entregue a ela por engano.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Agradecer e se apresentar"
+        },
+        {
+          "id": "m2",
+          "titulo": "Responder com expansão"
+        },
+        {
+          "id": "m3",
+          "titulo": "Pedir recomendações"
+        },
+        {
+          "id": "m4",
+          "titulo": "Interesse genuíno"
+        },
+        {
+          "id": "m5",
+          "titulo": "Encerrar com educação"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "move in",
+          "definicao": "to start living in a new home (mudar-se para)"
+        },
+        {
+          "termo": "settle in",
+          "definicao": "to get used to a new home or place (se instalar, se acostumar)"
+        },
+        {
+          "termo": "neighbourhood",
+          "definicao": "the area around where you live; Canadian and British spelling (bairro, vizinhança)"
+        },
+        {
+          "termo": "grocery store",
+          "definicao": "a shop that sells food and household items (mercado)"
+        },
+        {
+          "termo": "laundry room",
+          "definicao": "shared room with washing machines in a building (lavanderia do prédio)"
+        },
+        {
+          "termo": "the super",
+          "definicao": "the building superintendent, who handles repairs (zelador)"
+        },
+        {
+          "termo": "potluck",
+          "definicao": "a meal where every guest brings a dish to share (refeição em que cada um leva um prato)"
+        },
+        {
+          "termo": "bring a dish",
+          "definicao": "to take some food to share at a gathering (levar um prato)"
+        },
+        {
+          "termo": "keep it down",
+          "definicao": "to make less noise (fazer menos barulho)"
+        },
+        {
+          "termo": "drop by",
+          "definicao": "to visit briefly and informally (dar uma passada)"
+        },
+        {
+          "termo": "I'll let you go",
+          "definicao": "a polite way to end a conversation (não vou mais tomar seu tempo)"
+        },
+        {
+          "termo": "take care",
+          "definicao": "a friendly goodbye (se cuida)"
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "modulo": 2,
+      "titulo": "Jantar: alergia, prato errado e conta dividida",
+      "titulo_en": "Dinner at Marlowe's",
+      "arquivo": "aulas/2.2.md",
+      "objetivo": "Pedir uma refeição segura apesar de uma alergia, resolver um problema com o prato e fechar a conta certa, dividida.",
+      "cenario": "Sexta à noite no Marlowe's, bistrô cheio em Chicago. Você tem alergia a frutos do mar, espera uma colega atrasada, e o garçom Tyler cuida de seis mesas.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Explorar o cardápio"
+        },
+        {
+          "id": "m2",
+          "titulo": "Comunicar a alergia"
+        },
+        {
+          "id": "m3",
+          "titulo": "Fazer o pedido"
+        },
+        {
+          "id": "m4",
+          "titulo": "Resolver o problema do prato"
+        },
+        {
+          "id": "m5",
+          "titulo": "Fechar a conta"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "allergic to",
+          "definicao": "having a bad physical reaction to something (alérgico a)"
+        },
+        {
+          "termo": "shellfish",
+          "definicao": "shrimp, crab, lobster, mussels and similar seafood (frutos do mar)"
+        },
+        {
+          "termo": "cross-contamination",
+          "definicao": "when an allergen gets into food through shared tools or surfaces (contaminação cruzada)"
+        },
+        {
+          "termo": "on the side",
+          "definicao": "served separately, not on the dish (à parte)"
+        },
+        {
+          "termo": "gluten-free",
+          "definicao": "made without wheat or gluten (sem glúten)"
+        },
+        {
+          "termo": "medium-rare",
+          "definicao": "steak cooked pink in the middle (ao ponto para malpassado)"
+        },
+        {
+          "termo": "appetizer",
+          "definicao": "a small dish before the main course, US (entrada)"
+        },
+        {
+          "termo": "entrée",
+          "definicao": "in the US, the main course (prato principal, nos EUA)"
+        },
+        {
+          "termo": "the check",
+          "definicao": "the bill at a restaurant, US (a conta)"
+        },
+        {
+          "termo": "separate checks",
+          "definicao": "one bill per person (contas separadas)"
+        },
+        {
+          "termo": "split the bill",
+          "definicao": "to divide the total between people (dividir a conta)"
+        },
+        {
+          "termo": "tip",
+          "definicao": "extra money for the server, also called gratuity (gorjeta)"
+        },
+        {
+          "termo": "garnish",
+          "definicao": "a small decoration on a dish (decoração do prato)"
+        },
+        {
+          "termo": "to-go box",
+          "definicao": "a container to take leftovers home (embalagem para viagem)"
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "modulo": 2,
+      "titulo": "Devolução sem nota fiscal",
+      "titulo_en": "No Receipt, No Problem?",
+      "arquivo": "aulas/2.3.md",
+      "objetivo": "Conseguir reembolso ou troca de um produto com defeito sem o recibo, com cortesia britânica e sem desistir na primeira negativa.",
+      "cenario": "Loja de departamento Hartley & Finch, na Oxford Street, em Londres. O zíper da jaqueta de £120 quebrou no segundo uso, o recibo sumiu, e a atendente Priya segue a política à risca.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Expor o caso"
+        },
+        {
+          "id": "m2",
+          "titulo": "Dizer o que quer"
+        },
+        {
+          "id": "m3",
+          "titulo": "Contornar a objeção"
+        },
+        {
+          "id": "m4",
+          "titulo": "Escalar ou propor meio-termo"
+        },
+        {
+          "id": "m5",
+          "titulo": "Fechar e confirmar"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "receipt",
+          "definicao": "the paper or email that proves you paid (recibo, nota)"
+        },
+        {
+          "termo": "proof of purchase",
+          "definicao": "anything that shows you bought the item (comprovante de compra)"
+        },
+        {
+          "termo": "refund",
+          "definicao": "money given back (reembolso)"
+        },
+        {
+          "termo": "exchange",
+          "definicao": "swapping an item for another (troca)"
+        },
+        {
+          "termo": "store credit",
+          "definicao": "a voucher to spend in the same shop instead of money back (vale-compra)"
+        },
+        {
+          "termo": "faulty",
+          "definicao": "not working properly because of a defect (com defeito)"
+        },
+        {
+          "termo": "zip",
+          "definicao": "British for zipper (zíper)"
+        },
+        {
+          "termo": "wear and tear",
+          "definicao": "normal damage from use (desgaste natural)"
+        },
+        {
+          "termo": "policy",
+          "definicao": "the shop's official rules (política da loja)"
+        },
+        {
+          "termo": "bank statement",
+          "definicao": "the record of transactions from your bank (extrato bancário)"
+        },
+        {
+          "termo": "out of stock",
+          "definicao": "not available in the shop right now (esgotado)"
+        },
+        {
+          "termo": "goodwill gesture",
+          "definicao": "something offered to keep a customer happy, not because it's owed (gesto de boa vontade)"
+        },
+        {
+          "termo": "full price",
+          "definicao": "the original price, without discount (preço cheio)"
+        }
+      ]
+    },
+    {
+      "id": "2.4",
+      "modulo": 2,
+      "titulo": "Marcar consulta urgente por telefone",
+      "titulo_en": "Booking by Phone",
+      "arquivo": "aulas/2.4.md",
+      "objetivo": "Marcar por telefone o horário mais cedo possível, passar seus dados com clareza e entender quanto vai pagar.",
+      "cenario": "Ligação para a Lakeshore Family Dental, em Toronto, depois de lascar um dente. A recepcionista Denise atende várias linhas e fala rápido; não há nenhum apoio visual.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Motivo e urgência"
+        },
+        {
+          "id": "m2",
+          "titulo": "Negociar horário"
+        },
+        {
+          "id": "m3",
+          "titulo": "Passar os dados"
+        },
+        {
+          "id": "m4",
+          "titulo": "Seguro e custo"
+        },
+        {
+          "id": "m5",
+          "titulo": "Confirmar"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "book an appointment",
+          "definicao": "to arrange a time to see a professional (marcar consulta)"
+        },
+        {
+          "termo": "chipped tooth",
+          "definicao": "a tooth with a small piece broken off (dente lascado)"
+        },
+        {
+          "termo": "emergency slot",
+          "definicao": "a time kept free for urgent cases (horário de encaixe)"
+        },
+        {
+          "termo": "cancellation list",
+          "definicao": "a list of people who get called if someone cancels (lista de espera para desistências)"
+        },
+        {
+          "termo": "put you on hold",
+          "definicao": "to make a caller wait on the line (colocar na espera)"
+        },
+        {
+          "termo": "date of birth",
+          "definicao": "the day you were born (data de nascimento)"
+        },
+        {
+          "termo": "spell",
+          "definicao": "to say the letters of a word one by one (soletrar)"
+        },
+        {
+          "termo": "coverage",
+          "definicao": "what your insurance pays for (cobertura)"
+        },
+        {
+          "termo": "co-pay",
+          "definicao": "the fixed part of the cost you pay yourself (coparticipação)"
+        },
+        {
+          "termo": "insurance provider",
+          "definicao": "the company that gives you insurance (operadora do plano)"
+        },
+        {
+          "termo": "new patient",
+          "definicao": "someone who hasn't been to the clinic before (paciente novo)"
+        },
+        {
+          "termo": "intake form",
+          "definicao": "the form new patients fill in before the first visit (ficha de cadastro)"
+        },
+        {
+          "termo": "reschedule",
+          "definicao": "to move an appointment to another time (remarcar)"
+        }
+      ]
+    },
+    {
+      "id": "2.5",
+      "modulo": 2,
+      "titulo": "Visita a um apartamento para alugar",
+      "titulo_en": "Apartment Viewing",
+      "arquivo": "aulas/2.5.md",
+      "objetivo": "Descobrir as condições reais de um aluguel, apontar um problema, apresentar-se como bom inquilino e negociar pelo menos uma condição sem ceder à pressão.",
+      "cenario": "Visita a um apartamento de um quarto em Rathmines, Dublin, por €1.950 por mês. O agente Conor tem outra visita em quinze minutos e diz que há três interessados.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Perguntar as condições"
+        },
+        {
+          "id": "m2",
+          "titulo": "Apontar um problema"
+        },
+        {
+          "id": "m3",
+          "titulo": "Vender-se como inquilino"
+        },
+        {
+          "id": "m4",
+          "titulo": "Negociar"
+        },
+        {
+          "id": "m5",
+          "titulo": "Combinar o próximo passo"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "lease",
+          "definicao": "the rental contract, also called a tenancy agreement in Ireland and the UK (contrato de aluguel)"
+        },
+        {
+          "termo": "deposit",
+          "definicao": "money held against damage and returned at the end (caução)"
+        },
+        {
+          "termo": "bills included",
+          "definicao": "rent that already covers electricity, heating and internet (contas inclusas)"
+        },
+        {
+          "termo": "utilities",
+          "definicao": "electricity, gas, water and similar services (contas de consumo)"
+        },
+        {
+          "termo": "landlord",
+          "definicao": "the owner who rents the place out (proprietário, locador)"
+        },
+        {
+          "termo": "letting agent",
+          "definicao": "an agent who rents properties out for owners, UK and Ireland (corretor de aluguel)"
+        },
+        {
+          "termo": "damp",
+          "definicao": "wetness in the walls that brings a musty smell and mould (umidade, mofo)"
+        },
+        {
+          "termo": "reference",
+          "definicao": "a letter or contact vouching for you, for example a previous landlord (referência)"
+        },
+        {
+          "termo": "move-in date",
+          "definicao": "the day you can start living there (data de entrada)"
+        },
+        {
+          "termo": "notice period",
+          "definicao": "how long before leaving you must tell the landlord (aviso prévio)"
+        },
+        {
+          "termo": "furnished",
+          "definicao": "with furniture included (mobiliado)"
+        },
+        {
+          "termo": "viewing",
+          "definicao": "a visit to see a property (visita ao imóvel)"
+        },
+        {
+          "termo": "deal-breaker",
+          "definicao": "a problem big enough to make you say no (motivo para desistir)"
+        },
+        {
+          "termo": "flexibility",
+          "definicao": "room to change a condition (margem para negociar)"
+        }
+      ]
+    },
+    {
+      "id": "2.6",
+      "modulo": 2,
+      "titulo": "Combinar o fim de semana com amigos",
+      "titulo_en": "Weekend Plans",
+      "arquivo": "aulas/2.6.md",
+      "objetivo": "Dar sua opinião de verdade sobre um plano, propor e comparar alternativas e fechar um plano concreto que funcione para todos.",
+      "cenario": "Ligação com o amigo Jordan, em Vancouver, que quer acampar no Garibaldi Lake no sábado saindo às seis da manhã. A previsão dá chuva, e a amiga Mia, que entra na ligação, não tem carro.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Reagir com opinião"
+        },
+        {
+          "id": "m2",
+          "titulo": "Propor alternativa"
+        },
+        {
+          "id": "m3",
+          "titulo": "Comparar opções"
+        },
+        {
+          "id": "m4",
+          "titulo": "Lidar com a discordância"
+        },
+        {
+          "id": "m5",
+          "titulo": "Fechar o plano"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "be up for",
+          "definicao": "to want to do something (estar a fim de)"
+        },
+        {
+          "termo": "I'm down",
+          "definicao": "informal for \"I'm in, count me in\" (tô dentro)"
+        },
+        {
+          "termo": "backup plan",
+          "definicao": "a plan B (plano B)"
+        },
+        {
+          "termo": "carpool",
+          "definicao": "to share a car to go somewhere together (dividir o carro)"
+        },
+        {
+          "termo": "split the cost",
+          "definicao": "each person pays part of it (dividir os custos)"
+        },
+        {
+          "termo": "forecast",
+          "definicao": "the weather prediction (previsão do tempo)"
+        },
+        {
+          "termo": "day trip",
+          "definicao": "going somewhere and back on the same day (bate-volta)"
+        },
+        {
+          "termo": "trail",
+          "definicao": "a path for hiking (trilha)"
+        },
+        {
+          "termo": "rain check",
+          "definicao": "saying no for now but suggesting another time (fica para a próxima)"
+        },
+        {
+          "termo": "last-minute",
+          "definicao": "decided or done very late (de última hora)"
+        },
+        {
+          "termo": "it's a deal",
+          "definicao": "agreed (fechado, combinado)"
+        },
+        {
+          "termo": "low-key",
+          "definicao": "relaxed, not a big event (tranquilo, sem muita produção)"
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "modulo": 3,
+      "titulo": "Imigração no aeroporto de Toronto",
+      "titulo_en": "Immigration at Toronto Pearson",
+      "arquivo": "aulas/3.1.md",
+      "objetivo": "Passar pela imigração respondendo com clareza, coerência e calma, sem falar de menos nem de mais.",
+      "cenario": "Guichê de imigração do aeroporto Pearson, às sete da manhã, depois de um voo noturno de São Paulo. Três semanas de viagem, uma amiga em Montreal, queijo e goiabada na mala; a oficial Brennan anota tudo.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Propósito e duração"
+        },
+        {
+          "id": "m2",
+          "titulo": "Hospedagem e roteiro"
+        },
+        {
+          "id": "m3",
+          "titulo": "Vínculos com o Brasil"
+        },
+        {
+          "id": "m4",
+          "titulo": "Declaração de bens"
+        },
+        {
+          "id": "m5",
+          "titulo": "Pergunta inesperada"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "purpose of your visit",
+          "definicao": "why you're travelling (motivo da viagem)"
+        },
+        {
+          "termo": "length of stay",
+          "definicao": "how long you'll be in the country (tempo de permanência)"
+        },
+        {
+          "termo": "return ticket",
+          "definicao": "the ticket for the trip back (passagem de volta)"
+        },
+        {
+          "termo": "accommodation",
+          "definicao": "where you'll stay (hospedagem)"
+        },
+        {
+          "termo": "itinerary",
+          "definicao": "your travel plan, with places and dates (roteiro)"
+        },
+        {
+          "termo": "declare",
+          "definicao": "to tell customs about goods you're bringing in (declarar)"
+        },
+        {
+          "termo": "customs",
+          "definicao": "the control of goods entering a country (alfândega)"
+        },
+        {
+          "termo": "sealed",
+          "definicao": "closed in its original package (lacrado)"
+        },
+        {
+          "termo": "proof of funds",
+          "definicao": "evidence that you have enough money for the trip (comprovação de recursos)"
+        },
+        {
+          "termo": "ties to home",
+          "definicao": "your job, family and other reasons you'll go back (vínculos com o país de origem)"
+        },
+        {
+          "termo": "eTA",
+          "definicao": "Canada's Electronic Travel Authorization for visa-exempt visitors (autorização eletrônica de viagem)"
+        },
+        {
+          "termo": "secondary inspection",
+          "definicao": "a longer, more detailed check after the first booth (inspeção secundária)"
+        },
+        {
+          "termo": "overstay",
+          "definicao": "to stay longer than you're allowed (exceder o prazo de permanência)"
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "modulo": 3,
+      "titulo": "Conexão perdida em Chicago",
+      "titulo_en": "Missed Connection at O'Hare",
+      "arquivo": "aulas/3.2.md",
+      "objetivo": "Remarcar um voo perdido para chegar a tempo de um compromisso, saber onde está a mala e pedir o apoio a que você tem direito.",
+      "cenario": "O voo de São Paulo atrasou duas horas e você perdeu a conexão para Denver, onde é padrinho num casamento amanhã às dez. O agente Marcus, da North Star Airlines, está no fim de um turno de doze horas.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Expor a situação"
+        },
+        {
+          "id": "m2",
+          "titulo": "Pedir alternativa melhor"
+        },
+        {
+          "id": "m3",
+          "titulo": "Bagagem"
+        },
+        {
+          "id": "m4",
+          "titulo": "Apoio da companhia"
+        },
+        {
+          "id": "m5",
+          "titulo": "Confirmar o novo itinerário"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "missed connection",
+          "definicao": "arriving too late for your next flight (conexão perdida)"
+        },
+        {
+          "termo": "rebook",
+          "definicao": "to book again, usually a different flight or time (remarcar)"
+        },
+        {
+          "termo": "standby",
+          "definicao": "waiting at the gate for a free seat on a full flight (lista de espera)"
+        },
+        {
+          "termo": "fully booked",
+          "definicao": "with no seats left (lotado)"
+        },
+        {
+          "termo": "layover",
+          "definicao": "the time between connecting flights (escala)"
+        },
+        {
+          "termo": "boarding pass",
+          "definicao": "the document that lets you board (cartão de embarque)"
+        },
+        {
+          "termo": "checked bag",
+          "definicao": "a suitcase that travels in the hold (mala despachada)"
+        },
+        {
+          "termo": "reroute",
+          "definicao": "to send by a different route (redirecionar)"
+        },
+        {
+          "termo": "voucher",
+          "definicao": "a paper or code worth a service, such as a hotel night or a meal (voucher, vale)"
+        },
+        {
+          "termo": "entitled to",
+          "definicao": "having the right to (ter direito a)"
+        },
+        {
+          "termo": "mechanical issue",
+          "definicao": "a technical problem with the plane (problema mecânico)"
+        },
+        {
+          "termo": "weather delay",
+          "definicao": "a delay caused by the weather (atraso por mau tempo)"
+        },
+        {
+          "termo": "gate change",
+          "definicao": "when the departure gate changes (troca de portão)"
+        },
+        {
+          "termo": "red-eye",
+          "definicao": "an overnight flight (voo noturno)"
+        }
+      ]
+    },
+    {
+      "id": "3.3",
+      "modulo": 3,
+      "titulo": "Bagagem extraviada",
+      "titulo_en": "Lost Luggage at Heathrow",
+      "arquivo": "aulas/3.3.md",
+      "objetivo": "Registrar a mala extraviada corretamente, garantir a entrega a tempo e saber o que pode comprar com reembolso.",
+      "cenario": "Balcão de bagagens do Terminal 5 de Heathrow. A sua mala, com a roupa para um casamento em Oxford no sábado, não apareceu na esteira, e a atendente Sophie segue o formulário.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Expor o problema"
+        },
+        {
+          "id": "m2",
+          "titulo": "Descrever a mala"
+        },
+        {
+          "id": "m3",
+          "titulo": "Conteúdo e urgência"
+        },
+        {
+          "id": "m4",
+          "titulo": "Processo e reembolso"
+        },
+        {
+          "id": "m5",
+          "titulo": "Dados e referência"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "baggage claim",
+          "definicao": "the airport area where you collect your bags (restituição de bagagem)"
+        },
+        {
+          "termo": "carousel",
+          "definicao": "the moving belt where bags come out (esteira)"
+        },
+        {
+          "termo": "reference number",
+          "definicao": "the code that identifies your case (número de protocolo)"
+        },
+        {
+          "termo": "delayed baggage",
+          "definicao": "luggage that didn't arrive with you (bagagem extraviada)"
+        },
+        {
+          "termo": "hard-shell",
+          "definicao": "describes a suitcase with a rigid case (rígida)"
+        },
+        {
+          "termo": "handle",
+          "definicao": "the part of a bag you hold (alça)"
+        },
+        {
+          "termo": "wheels",
+          "definicao": "the small wheels at the bottom of a suitcase (rodinhas)"
+        },
+        {
+          "termo": "name tag",
+          "definicao": "a label with your name and contact (etiqueta de identificação)"
+        },
+        {
+          "termo": "essentials",
+          "definicao": "basic things you need right away (itens de primeira necessidade)"
+        },
+        {
+          "termo": "toiletries",
+          "definicao": "toothbrush, soap, shampoo and so on (artigos de higiene)"
+        },
+        {
+          "termo": "reimburse",
+          "definicao": "to pay back money someone spent (reembolsar, ressarcir)"
+        },
+        {
+          "termo": "courier",
+          "definicao": "a company or person that delivers packages (transportadora, entregador)"
+        },
+        {
+          "termo": "track",
+          "definicao": "to follow where something is (rastrear)"
+        },
+        {
+          "termo": "claim form",
+          "definicao": "the form you fill in to ask for compensation (formulário de reclamação)"
+        }
+      ]
+    },
+    {
+      "id": "3.4",
+      "modulo": 3,
+      "titulo": "Problema no hotel",
+      "titulo_en": "The Room Isn't Right",
+      "arquivo": "aulas/3.4.md",
+      "objetivo": "Conseguir uma solução decente para a noite e uma compensação justa depois de um overbooking, sem perder a cortesia.",
+      "cenario": "Onze da noite na recepção do The Royal Mile Inn, em Edimburgo, em pleno Fringe Festival. O quarto duplo que você pagou antecipado foi vendido duas vezes, e o recepcionista Callum só oferece um quarto sem janela no subsolo.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Apresentar a reserva"
+        },
+        {
+          "id": "m2",
+          "titulo": "Recusar com razão"
+        },
+        {
+          "id": "m3",
+          "titulo": "Propor soluções"
+        },
+        {
+          "id": "m4",
+          "titulo": "Garantir a noite"
+        },
+        {
+          "id": "m5",
+          "titulo": "Compensação com a gerente"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "overbooked",
+          "definicao": "with more reservations sold than rooms available (com overbooking)"
+        },
+        {
+          "termo": "booking",
+          "definicao": "a reservation, UK (reserva)"
+        },
+        {
+          "termo": "confirmation number",
+          "definicao": "the code that proves your reservation (número de confirmação)"
+        },
+        {
+          "termo": "prepaid",
+          "definicao": "paid in advance (pago antecipadamente)"
+        },
+        {
+          "termo": "non-refundable",
+          "definicao": "can't be refunded (não reembolsável)"
+        },
+        {
+          "termo": "upgrade",
+          "definicao": "a better room at no extra cost; the opposite is a downgrade (upgrade)"
+        },
+        {
+          "termo": "complimentary",
+          "definicao": "free, offered by the hotel (cortesia)"
+        },
+        {
+          "termo": "refund the difference",
+          "definicao": "to pay back the gap between two prices (devolver a diferença)"
+        },
+        {
+          "termo": "night manager",
+          "definicao": "the person in charge overnight (gerente da noite)"
+        },
+        {
+          "termo": "goodwill gesture",
+          "definicao": "something offered to keep a guest happy (gesto de boa vontade)"
+        },
+        {
+          "termo": "inconvenience",
+          "definicao": "the trouble caused to someone; a noun (transtorno)"
+        },
+        {
+          "termo": "accommodate",
+          "definicao": "to find room for someone or meet their needs (acomodar, atender)"
+        },
+        {
+          "termo": "in writing",
+          "definicao": "written down, for example in an email (por escrito)"
+        }
+      ]
+    },
+    {
+      "id": "3.5",
+      "modulo": 3,
+      "titulo": "Farmácia e pronto atendimento",
+      "titulo_en": "Urgent Care in New York",
+      "arquivo": "aulas/3.5.md",
+      "objetivo": "Descrever sintomas com precisão, receber um tratamento seguro para a sua alergia, entender as instruções e garantir a documentação para o seguro.",
+      "cenario": "Terceiro dia de férias no Brooklyn, com dor de garganta, febre e uma vermelhidão no braço. A farmacêutica Angela manda você a uma clínica sem agendamento, onde atende o Dr. Okafor; você é alérgico a penicilina.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Descrever os sintomas"
+        },
+        {
+          "id": "m2",
+          "titulo": "Pedir conselho"
+        },
+        {
+          "id": "m3",
+          "titulo": "Alergia e remédios em uso"
+        },
+        {
+          "id": "m4",
+          "titulo": "Custo e seguro"
+        },
+        {
+          "id": "m5",
+          "titulo": "Confirmar as instruções"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "sore throat",
+          "definicao": "pain in the throat (dor de garganta)"
+        },
+        {
+          "termo": "fever",
+          "definicao": "a high body temperature (febre)"
+        },
+        {
+          "termo": "rash",
+          "definicao": "red patches or spots on the skin (vermelhidão, erupção)"
+        },
+        {
+          "termo": "swollen",
+          "definicao": "bigger than normal because of inflammation (inchado)"
+        },
+        {
+          "termo": "itchy",
+          "definicao": "making you want to scratch (que coça)"
+        },
+        {
+          "termo": "symptoms",
+          "definicao": "signs of an illness (sintomas)"
+        },
+        {
+          "termo": "over-the-counter",
+          "definicao": "medicine you can buy without a prescription (sem receita)"
+        },
+        {
+          "termo": "prescription",
+          "definicao": "a doctor's written order for medicine (receita médica)"
+        },
+        {
+          "termo": "dosage",
+          "definicao": "how much medicine to take and how often (posologia)"
+        },
+        {
+          "termo": "side effects",
+          "definicao": "unwanted effects of a medicine (efeitos colaterais)"
+        },
+        {
+          "termo": "drowsy",
+          "definicao": "sleepy (sonolento)"
+        },
+        {
+          "termo": "walk-in clinic",
+          "definicao": "a clinic you can visit without an appointment (clínica sem agendamento)"
+        },
+        {
+          "termo": "co-pay",
+          "definicao": "the fixed part of the cost you pay yourself (coparticipação)"
+        },
+        {
+          "termo": "travel insurance",
+          "definicao": "insurance that covers you abroad (seguro-viagem)"
+        },
+        {
+          "termo": "itemized receipt",
+          "definicao": "a receipt that lists each service and its price (recibo detalhado)"
+        }
+      ]
+    },
+    {
+      "id": "3.6",
+      "modulo": 3,
+      "titulo": "Locadora de carros em Orlando",
+      "titulo_en": "Car Rental in Orlando",
+      "arquivo": "aulas/3.6.md",
+      "objetivo": "Retirar o carro reservado pelo preço reservado, recusar extras desnecessários e registrar o dano que já existia.",
+      "cenario": "Balcão da SunState Car Rental no aeroporto de Orlando, às dez da noite, com a família cansada atrás de você. A atendente Brittany ganha comissão por upgrade e seguro; no estacionamento, Mike faz a vistoria.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Reserva e o que inclui"
+        },
+        {
+          "id": "m2",
+          "titulo": "Recusar um extra"
+        },
+        {
+          "id": "m3",
+          "titulo": "Entender um termo"
+        },
+        {
+          "id": "m4",
+          "titulo": "Registrar o dano"
+        },
+        {
+          "id": "m5",
+          "titulo": "Condições de devolução"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "pick-up",
+          "definicao": "collecting the rental car (retirada)"
+        },
+        {
+          "termo": "drop-off",
+          "definicao": "returning the rental car (devolução)"
+        },
+        {
+          "termo": "upgrade",
+          "definicao": "a bigger or better car class (upgrade de categoria)"
+        },
+        {
+          "termo": "collision damage waiver",
+          "definicao": "optional cover for damage to the rental car, CDW (proteção contra danos ao veículo)"
+        },
+        {
+          "termo": "liability",
+          "definicao": "cover for damage you cause to other people (seguro contra terceiros)"
+        },
+        {
+          "termo": "deductible",
+          "definicao": "the amount you pay before insurance pays, US (franquia)"
+        },
+        {
+          "termo": "toll transponder",
+          "definicao": "a device that pays highway tolls automatically (tag de pedágio)"
+        },
+        {
+          "termo": "full-to-full",
+          "definicao": "you get the car with a full tank and return it full (tanque cheio na retirada e na devolução)"
+        },
+        {
+          "termo": "dent",
+          "definicao": "a small hollow in metal from a knock (amassado)"
+        },
+        {
+          "termo": "scratch",
+          "definicao": "a thin mark on a surface (arranhão)"
+        },
+        {
+          "termo": "bumper",
+          "definicao": "the bar at the front or back of a car (para-choque)"
+        },
+        {
+          "termo": "windshield",
+          "definicao": "the front window of a car, US (para-brisa)"
+        },
+        {
+          "termo": "mileage",
+          "definicao": "the distance driven, or the allowance for it (quilometragem)"
+        },
+        {
+          "termo": "hold on the card",
+          "definicao": "an amount blocked on your credit card as a guarantee (bloqueio no cartão)"
+        },
+        {
+          "termo": "additional driver",
+          "definicao": "another person allowed to drive the car (motorista adicional)"
+        }
+      ]
+    },
+    {
+      "id": "4.1",
+      "modulo": 4,
+      "titulo": "O potluck da Linda: conte uma história",
+      "titulo_en": "The Potluck Story",
+      "arquivo": "aulas/4.1.md",
+      "objetivo": "Contar uma história com começo, meio e fim que prenda a atenção, lidar com interrupções e reagir à história de outra pessoa.",
+      "cenario": "O potluck do prédio em Toronto para o qual a Linda convidou você na aula 2.1. A conversa cai em desastres de viagem, Linda pede a sua história e o vizinho Tom, piadista, interrompe.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Ambientar a história"
+        },
+        {
+          "id": "m2",
+          "titulo": "Encadear os fatos"
+        },
+        {
+          "id": "m3",
+          "titulo": "Lidar com a interrupção"
+        },
+        {
+          "id": "m4",
+          "titulo": "Clímax e avaliação"
+        },
+        {
+          "id": "m5",
+          "titulo": "Reagir à história do outro"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "back in",
+          "definicao": "sets a story in the past, as in \"back in 2019\" (lá em)"
+        },
+        {
+          "termo": "out of nowhere",
+          "definicao": "suddenly and unexpectedly (do nada)"
+        },
+        {
+          "termo": "it turned out",
+          "definicao": "introduces what was discovered to be true (no fim, acabou que)"
+        },
+        {
+          "termo": "by the time",
+          "definicao": "when one thing happened, another had already happened (quando ... já)"
+        },
+        {
+          "termo": "to make matters worse",
+          "definicao": "adds one more problem (para piorar)"
+        },
+        {
+          "termo": "in the end",
+          "definicao": "finally, after everything (no fim)"
+        },
+        {
+          "termo": "looking back",
+          "definicao": "thinking about it now (olhando para trás)"
+        },
+        {
+          "termo": "freak out",
+          "definicao": "to panic or get very upset (surtar)"
+        },
+        {
+          "termo": "nightmare",
+          "definicao": "a very bad experience (pesadelo)"
+        },
+        {
+          "termo": "hilarious",
+          "definicao": "extremely funny (hilário)"
+        },
+        {
+          "termo": "no way",
+          "definicao": "shows surprise or disbelief (não acredito!)"
+        },
+        {
+          "termo": "to cut a long story short",
+          "definicao": "to skip the details (resumindo)"
+        },
+        {
+          "termo": "I'll never forget",
+          "definicao": "introduces a memorable moment (nunca vou esquecer)"
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "modulo": 4,
+      "titulo": "Explicando o Brasil para uma amiga curiosa",
+      "titulo_en": "Explaining Brazil",
+      "arquivo": "aulas/4.2.md",
+      "objetivo": "Explicar costumes sem tradução direta, responder a estereótipos com nuance e dar conselhos práticos e personalizados.",
+      "cenario": "Café em Fitzroy, Melbourne, com a colega Chloe, que vai ao Carnaval de Olinda e ao Rio em fevereiro. Ela tem mil perguntas, do Pix ao jeitinho, e traz os estereótipos que ouviu da mãe.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Explicar o intraduzível"
+        },
+        {
+          "id": "m2",
+          "titulo": "Responder a um estereótipo"
+        },
+        {
+          "id": "m3",
+          "titulo": "Dar conselhos práticos"
+        },
+        {
+          "id": "m4",
+          "titulo": "Comparar culturas"
+        },
+        {
+          "id": "m5",
+          "titulo": "Recomendar sob medida"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "stereotype",
+          "definicao": "a fixed, oversimplified idea about a group (estereótipo)"
+        },
+        {
+          "termo": "generalise",
+          "definicao": "to say something is true of everyone; Australian and British spelling (generalizar)"
+        },
+        {
+          "termo": "it depends on the region",
+          "definicao": "things vary from one area to another (depende da região)"
+        },
+        {
+          "termo": "laid-back",
+          "definicao": "relaxed and easy-going (tranquilo, descontraído)"
+        },
+        {
+          "termo": "a workaround",
+          "definicao": "an informal way around a rule or problem (um jeito de contornar)"
+        },
+        {
+          "termo": "cheek kiss",
+          "definicao": "a kiss on the cheek as a greeting (beijo no rosto)"
+        },
+        {
+          "termo": "instant payment",
+          "definicao": "a money transfer that arrives in seconds, like Pix (pagamento instantâneo)"
+        },
+        {
+          "termo": "street food",
+          "definicao": "food sold by vendors on the street (comida de rua)"
+        },
+        {
+          "termo": "pickpocket",
+          "definicao": "a thief who steals from pockets and bags (batedor de carteira)"
+        },
+        {
+          "termo": "keep an eye on",
+          "definicao": "to watch something carefully (ficar de olho em)"
+        },
+        {
+          "termo": "off the beaten track",
+          "definicao": "away from the usual tourist places (fora do roteiro turístico)"
+        },
+        {
+          "termo": "overrated",
+          "definicao": "less good than people say; the opposite is underrated (superestimado)"
+        },
+        {
+          "termo": "tricky",
+          "definicao": "difficult, needing care (complicado, delicado)"
+        }
+      ]
+    },
+    {
+      "id": "4.3",
+      "modulo": 4,
+      "titulo": "Conflito com colega de casa",
+      "titulo_en": "House Rules",
+      "arquivo": "aulas/4.3.md",
+      "objetivo": "Levantar problemas de convivência sem atacar, ouvir a queixa do outro e sair com um acordo concreto.",
+      "cenario": "Apartamento dividido em Hackney, Londres: a louça do Ben está na pia há quatro dias, a namorada dele praticamente mora lá sem dividir as contas, e a conta de luz veio £180. Você chamou o Ben para conversar na cozinha.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Abrir com suavidade"
+        },
+        {
+          "id": "m2",
+          "titulo": "Problema e impacto"
+        },
+        {
+          "id": "m3",
+          "titulo": "Acolher a queixa dele"
+        },
+        {
+          "id": "m4",
+          "titulo": "Propor solução"
+        },
+        {
+          "id": "m5",
+          "titulo": "Fechar o acordo"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "flatmate",
+          "definicao": "a person you share a flat with, UK (colega de apartamento)"
+        },
+        {
+          "termo": "chores",
+          "definicao": "routine housework (tarefas domésticas)"
+        },
+        {
+          "termo": "rota",
+          "definicao": "a schedule of who does what and when, UK (escala)"
+        },
+        {
+          "termo": "the washing-up",
+          "definicao": "washing the dishes, UK (lavar a louça)"
+        },
+        {
+          "termo": "pile up",
+          "definicao": "to accumulate (acumular)"
+        },
+        {
+          "termo": "split the bills",
+          "definicao": "to share the cost of household bills (dividir as contas)"
+        },
+        {
+          "termo": "fair share",
+          "definicao": "the part that's fair for each person (a parte justa)"
+        },
+        {
+          "termo": "bother",
+          "definicao": "to annoy or worry someone (incomodar)"
+        },
+        {
+          "termo": "keep it down",
+          "definicao": "to make less noise (fazer menos barulho)"
+        },
+        {
+          "termo": "make a big deal",
+          "definicao": "to treat something as more serious than it is, \"make a big deal out of it\" (fazer tempestade)"
+        },
+        {
+          "termo": "on the same page",
+          "definicao": "agreeing and understanding things the same way (alinhados)"
+        },
+        {
+          "termo": "compromise",
+          "definicao": "an agreement where each side gives something up (meio-termo)"
+        },
+        {
+          "termo": "fair enough",
+          "definicao": "\"that's reasonable, I accept that\" (justo, faz sentido)"
+        }
+      ]
+    },
+    {
+      "id": "4.4",
+      "modulo": 4,
+      "titulo": "Debate no pub: trabalho remoto e IA",
+      "titulo_en": "Hot Take at the Pub",
+      "arquivo": "aulas/4.4.md",
+      "objetivo": "Defender uma opinião com razões e exemplos, conceder quando for justo e chegar a uma posição com nuance.",
+      "cenario": "Pub em Dublin numa sexta, depois do trabalho. Aoife, gerente de produto que adora provocar, comenta a volta ao escritório quatro dias por semana e, claro, se a IA vai tomar o nosso emprego.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Posição clara"
+        },
+        {
+          "id": "m2",
+          "titulo": "Conceder e rebater"
+        },
+        {
+          "id": "m3",
+          "titulo": "Desafiar um argumento"
+        },
+        {
+          "id": "m4",
+          "titulo": "Hipótese"
+        },
+        {
+          "id": "m5",
+          "titulo": "Nuance final"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "hybrid",
+          "definicao": "mixing office and remote work (híbrido)"
+        },
+        {
+          "termo": "commute",
+          "definicao": "the trip to and from work (trajeto casa-trabalho)"
+        },
+        {
+          "termo": "productivity",
+          "definicao": "how much work gets done (produtividade)"
+        },
+        {
+          "termo": "burnout",
+          "definicao": "exhaustion caused by too much work stress (esgotamento)"
+        },
+        {
+          "termo": "hot take",
+          "definicao": "a deliberately provocative opinion (opinião polêmica)"
+        },
+        {
+          "termo": "devil's advocate",
+          "definicao": "someone who argues the other side to test an idea (advogado do diabo)"
+        },
+        {
+          "termo": "it cuts both ways",
+          "definicao": "it has effects on both sides (vale para os dois lados)"
+        },
+        {
+          "termo": "fair point",
+          "definicao": "\"you're right about that\" (é verdade, bem lembrado)"
+        },
+        {
+          "termo": "to some extent",
+          "definicao": "partly (até certo ponto)"
+        },
+        {
+          "termo": "in the long run",
+          "definicao": "over a long period (a longo prazo)"
+        },
+        {
+          "termo": "overhyped",
+          "definicao": "talked about as better than it really is (exagerado)"
+        },
+        {
+          "termo": "trade-off",
+          "definicao": "giving up one thing to get another (troca, custo-benefício)"
+        },
+        {
+          "termo": "mandate",
+          "definicao": "an official order or requirement (determinação, obrigatoriedade)"
+        },
+        {
+          "termo": "back-to-office",
+          "definicao": "a policy of returning to work in the office (volta ao escritório)"
+        }
+      ]
+    },
+    {
+      "id": "5.1",
+      "modulo": 5,
+      "titulo": "Triagem com recrutadora",
+      "titulo_en": "Recruiter Phone Screen",
+      "arquivo": "aulas/5.1.md",
+      "objetivo": "Passar da triagem: apresentar-se com um pitch claro, ligar a experiência à vaga, responder sobre logística e salário sem se prejudicar e fazer boas perguntas.",
+      "cenario": "Ligação de vinte minutos com Rachel Kim, recrutadora da Northwind Analytics, em Toronto, para uma vaga real sua ou, por padrão, de analista de dados. Ela segue um roteiro e anota tudo.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Falar de si"
+        },
+        {
+          "id": "m2",
+          "titulo": "Motivação"
+        },
+        {
+          "id": "m3",
+          "titulo": "Logística"
+        },
+        {
+          "id": "m4",
+          "titulo": "Salário"
+        },
+        {
+          "id": "m5",
+          "titulo": "Perguntas e próximos passos"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "role",
+          "definicao": "the job or position (cargo, função)"
+        },
+        {
+          "termo": "background",
+          "definicao": "your education and experience so far (formação e trajetória)"
+        },
+        {
+          "termo": "hands-on experience",
+          "definicao": "practical experience of doing the work (experiência prática)"
+        },
+        {
+          "termo": "track record",
+          "definicao": "your history of results (histórico de resultados)"
+        },
+        {
+          "termo": "cross-functional",
+          "definicao": "involving people from different teams (entre áreas)"
+        },
+        {
+          "termo": "stakeholder",
+          "definicao": "a person with an interest in the work (parte interessada)"
+        },
+        {
+          "termo": "notice period",
+          "definicao": "the time you must keep working after you resign (aviso prévio)"
+        },
+        {
+          "termo": "sponsorship",
+          "definicao": "an employer supporting your work visa (patrocínio de visto)"
+        },
+        {
+          "termo": "work permit",
+          "definicao": "permission to work in a country (autorização de trabalho)"
+        },
+        {
+          "termo": "salary range",
+          "definicao": "the minimum and maximum pay for a role (faixa salarial)"
+        },
+        {
+          "termo": "ballpark",
+          "definicao": "a rough estimate (valor aproximado)"
+        },
+        {
+          "termo": "compensation package",
+          "definicao": "salary plus bonus and benefits (pacote de remuneração)"
+        },
+        {
+          "termo": "career gap",
+          "definicao": "a period without a job (lacuna no currículo)"
+        },
+        {
+          "termo": "next steps",
+          "definicao": "what happens after this stage (próximos passos)"
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "modulo": 5,
+      "titulo": "Entrevista comportamental",
+      "titulo_en": "Behavioral Interview (STAR)",
+      "arquivo": "aulas/5.2.md",
+      "objetivo": "Responder a perguntas comportamentais com histórias reais no formato STAR, com a sua ação em primeiro plano e resultados em números.",
+      "cenario": "Videochamada com David Mensah, gerente do time na Northwind. Ele é simpático, mas cava com perguntas de seguimento e não aceita resposta genérica.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "STAR completo"
+        },
+        {
+          "id": "m2",
+          "titulo": "Ação em primeira pessoa"
+        },
+        {
+          "id": "m3",
+          "titulo": "Fracasso com aprendizado"
+        },
+        {
+          "id": "m4",
+          "titulo": "Resultado mensurável"
+        },
+        {
+          "id": "m5",
+          "titulo": "Pergunta de qualidade"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "take ownership",
+          "definicao": "to take responsibility for a task and its result (assumir a responsabilidade)"
+        },
+        {
+          "termo": "stakeholder",
+          "definicao": "a person with an interest in the work (parte interessada)"
+        },
+        {
+          "termo": "deadline",
+          "definicao": "the date or time something must be done by (prazo)"
+        },
+        {
+          "termo": "prioritise",
+          "definicao": "to decide what comes first; Canadian and British spelling (priorizar)"
+        },
+        {
+          "termo": "escalate",
+          "definicao": "to take a problem to someone more senior (escalar)"
+        },
+        {
+          "termo": "trade-off",
+          "definicao": "giving up one thing to get another (troca, custo-benefício)"
+        },
+        {
+          "termo": "outcome",
+          "definicao": "the final result (resultado, desfecho)"
+        },
+        {
+          "termo": "measurable",
+          "definicao": "something you can express in numbers (mensurável)"
+        },
+        {
+          "termo": "lessons learned",
+          "definicao": "what you learned from an experience (lições aprendidas)"
+        },
+        {
+          "termo": "push back",
+          "definicao": "to resist or disagree with a request (questionar, contestar)"
+        },
+        {
+          "termo": "align",
+          "definicao": "to agree on the same goal or approach (alinhar)"
+        },
+        {
+          "termo": "miscommunication",
+          "definicao": "a failure to understand each other (falha de comunicação)"
+        },
+        {
+          "termo": "accountability",
+          "definicao": "being answerable for results (responsabilização)"
+        },
+        {
+          "termo": "initiative",
+          "definicao": "acting without being asked (iniciativa)"
+        }
+      ]
+    },
+    {
+      "id": "5.3",
+      "modulo": 5,
+      "titulo": "Entrevista final: apresente um projeto",
+      "titulo_en": "Walk Me Through It",
+      "arquivo": "aulas/5.3.md",
+      "objetivo": "Explicar um projeto com clareza para alguém de fora da área, defender as decisões, fazer perguntas estratégicas e fechar com bons argumentos.",
+      "cenario": "Rodada final, por vídeo, com Elena Rossi, Head of Product, italiana que mora em Londres. Direta e curiosa, ela pede o projeto de que você mais se orgulha e depois aperta nas decisões.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Contexto e problema"
+        },
+        {
+          "id": "m2",
+          "titulo": "Decisões e trade-offs"
+        },
+        {
+          "id": "m3",
+          "titulo": "Defender sob desafio"
+        },
+        {
+          "id": "m4",
+          "titulo": "Perguntas estratégicas"
+        },
+        {
+          "id": "m5",
+          "titulo": "Por que você"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "walk someone through",
+          "definicao": "to explain something step by step (explicar passo a passo)"
+        },
+        {
+          "termo": "scope",
+          "definicao": "what a project includes and leaves out (escopo)"
+        },
+        {
+          "termo": "trade-off",
+          "definicao": "giving up one thing to get another (troca, custo-benefício)"
+        },
+        {
+          "termo": "bottleneck",
+          "definicao": "the point that slows everything down (gargalo)"
+        },
+        {
+          "termo": "scale",
+          "definicao": "to grow to handle much more (escalar)"
+        },
+        {
+          "termo": "constraint",
+          "definicao": "a limit you have to work within (restrição)"
+        },
+        {
+          "termo": "stakeholder buy-in",
+          "definicao": "support from the people affected (adesão das partes interessadas)"
+        },
+        {
+          "termo": "roadmap",
+          "definicao": "the plan of what will be built and when (roteiro do produto)"
+        },
+        {
+          "termo": "iterate",
+          "definicao": "to improve through repeated versions (iterar)"
+        },
+        {
+          "termo": "metrics",
+          "definicao": "the numbers used to measure success (métricas)"
+        },
+        {
+          "termo": "impact",
+          "definicao": "the effect or difference made (impacto)"
+        },
+        {
+          "termo": "in a nutshell",
+          "definicao": "in very few words (em poucas palavras)"
+        },
+        {
+          "termo": "off the top of my head",
+          "definicao": "without checking, from memory (de cabeça)"
+        },
+        {
+          "termo": "takeaway",
+          "definicao": "the main point to remember (principal lição)"
+        }
+      ]
+    },
+    {
+      "id": "5.4",
+      "modulo": 5,
+      "titulo": "Negociação da proposta",
+      "titulo_en": "Negotiating the Offer",
+      "arquivo": "aulas/5.4.md",
+      "objetivo": "Melhorar uma proposta de emprego sem estragar a relação: mostrar entusiasmo, contrapropor com justificativa, negociar o pacote e definir prazos.",
+      "cenario": "Rachel Kim liga de novo, agora com a oferta: CAD 92 mil por ano, início em duas semanas, sem ajuda de mudança. Você pesquisou que o mercado paga de 98 a 110 mil e precisa de quatro semanas de aviso prévio.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Receber bem e ganhar tempo"
+        },
+        {
+          "id": "m2",
+          "titulo": "Contraproposta"
+        },
+        {
+          "id": "m3",
+          "titulo": "Negociar além do salário"
+        },
+        {
+          "id": "m4",
+          "titulo": "Data de início"
+        },
+        {
+          "id": "m5",
+          "titulo": "Resumo e prazo"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "offer letter",
+          "definicao": "the formal written job offer (carta-oferta)"
+        },
+        {
+          "termo": "base salary",
+          "definicao": "fixed pay before bonuses (salário-base)"
+        },
+        {
+          "termo": "salary band",
+          "definicao": "the pay range set for a level (faixa salarial do cargo)"
+        },
+        {
+          "termo": "signing bonus",
+          "definicao": "a one-off payment for joining (bônus de contratação)"
+        },
+        {
+          "termo": "equity",
+          "definicao": "shares or stock options in the company (participação acionária)"
+        },
+        {
+          "termo": "relocation package",
+          "definicao": "help with moving costs (ajuda de mudança)"
+        },
+        {
+          "termo": "paid time off",
+          "definicao": "paid vacation days, PTO (férias remuneradas)"
+        },
+        {
+          "termo": "notice period",
+          "definicao": "the time you must keep working after you resign (aviso prévio)"
+        },
+        {
+          "termo": "start date",
+          "definicao": "your first day of work (data de início)"
+        },
+        {
+          "termo": "counteroffer",
+          "definicao": "an offer made in response to an offer (contraproposta)"
+        },
+        {
+          "termo": "benefits",
+          "definicao": "health insurance, retirement plan and similar perks (benefícios)"
+        },
+        {
+          "termo": "gross and net",
+          "definicao": "pay before tax and pay after tax (bruto e líquido)"
+        },
+        {
+          "termo": "ballpark",
+          "definicao": "a rough estimate (valor aproximado)"
+        },
+        {
+          "termo": "in writing",
+          "definicao": "written down, for example in an email (por escrito)"
+        }
+      ]
+    },
+    {
+      "id": "6.1",
+      "modulo": 6,
+      "titulo": "Primeira semana: apresentação ao time",
+      "titulo_en": "First Week, New Team",
+      "arquivo": "aulas/6.1.md",
+      "objetivo": "Causar boa primeira impressão num time distribuído, criar vínculo com o colega que vai te acompanhar e descobrir as regras não escritas do time.",
+      "cenario": "Segunda-feira, reunião semanal da Northwind com gente de Toronto, Lisboa e Bangalore. A gerente Priya Nair pede que você se apresente; depois vem um café virtual com Lucas, o seu buddy de Lisboa.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Apresentação ao time"
+        },
+        {
+          "id": "m2",
+          "titulo": "Pergunta do time"
+        },
+        {
+          "id": "m3",
+          "titulo": "Conversa com o Lucas"
+        },
+        {
+          "id": "m4",
+          "titulo": "Regras não escritas"
+        },
+        {
+          "id": "m5",
+          "titulo": "Próximo passo"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "onboarding",
+          "definicao": "the process of joining a company (integração)"
+        },
+        {
+          "termo": "buddy",
+          "definicao": "a colleague who helps a new hire settle in (padrinho de integração)"
+        },
+        {
+          "termo": "ramp up",
+          "definicao": "to get up to speed in a new role (pegar o ritmo)"
+        },
+        {
+          "termo": "time zone",
+          "definicao": "a region that shares the same clock time (fuso horário)"
+        },
+        {
+          "termo": "async",
+          "definicao": "not at the same time, like written updates instead of meetings (assíncrono)"
+        },
+        {
+          "termo": "stand-up",
+          "definicao": "a short daily team meeting (reunião diária)"
+        },
+        {
+          "termo": "ping",
+          "definicao": "to send someone a quick message (mandar uma mensagem)"
+        },
+        {
+          "termo": "OOO",
+          "definicao": "out of office (fora do escritório, de folga)"
+        },
+        {
+          "termo": "EOD",
+          "definicao": "end of day (fim do dia)"
+        },
+        {
+          "termo": "take it offline",
+          "definicao": "to discuss something later, outside the meeting (falar disso depois)"
+        },
+        {
+          "termo": "touch base",
+          "definicao": "to check in briefly (alinhar rapidinho)"
+        },
+        {
+          "termo": "bandwidth",
+          "definicao": "the time and energy you have for more work (disponibilidade)"
+        },
+        {
+          "termo": "sync",
+          "definicao": "a short meeting to get aligned (reunião rápida de alinhamento)"
+        },
+        {
+          "termo": "heads-up",
+          "definicao": "an advance warning (um aviso, um toque)"
+        }
+      ]
+    },
+    {
+      "id": "6.2",
+      "modulo": 6,
+      "titulo": "Esclarecendo uma tarefa vaga",
+      "titulo_en": "Clarifying a Vague Task",
+      "arquivo": "aulas/6.2.md",
+      "objetivo": "Sair de uma conversa com um chefe indireto sabendo o escopo, o prazo, o público, o formato e a prioridade da tarefa.",
+      "cenario": "Conversa de quinze minutos com o gerente Mark Davies, britânico, ocupado e indireto, que quer \"alguma coisa\" sobre os cancelamentos de clientes para logo. Você já tem outra entrega na quinta.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Parafrasear o pedido"
+        },
+        {
+          "id": "m2",
+          "titulo": "Prazo concreto"
+        },
+        {
+          "id": "m3",
+          "titulo": "Público e formato"
+        },
+        {
+          "id": "m4",
+          "titulo": "Conflito de prioridade"
+        },
+        {
+          "id": "m5",
+          "titulo": "Resumo e próximo passo"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "scope",
+          "definicao": "what a piece of work includes and leaves out (escopo)"
+        },
+        {
+          "termo": "deliverable",
+          "definicao": "the thing you have to hand over (entregável)"
+        },
+        {
+          "termo": "deadline",
+          "definicao": "the date or time something must be done by (prazo)"
+        },
+        {
+          "termo": "priority",
+          "definicao": "what should be done first (prioridade)"
+        },
+        {
+          "termo": "audience",
+          "definicao": "who it's for (público)"
+        },
+        {
+          "termo": "first version",
+          "definicao": "an early, simple version, sometimes called an MVP (primeira versão)"
+        },
+        {
+          "termo": "scope creep",
+          "definicao": "when a task keeps growing beyond the plan (escopo que não para de crescer)"
+        },
+        {
+          "termo": "ETA",
+          "definicao": "estimated time of arrival or completion (previsão de entrega)"
+        },
+        {
+          "termo": "sign-off",
+          "definicao": "formal approval (aprovação)"
+        },
+        {
+          "termo": "recap",
+          "definicao": "a short summary (resumo)"
+        },
+        {
+          "termo": "slip",
+          "definicao": "to be delayed, as in \"the other deadline might slip\" (atrasar)"
+        },
+        {
+          "termo": "bandwidth",
+          "definicao": "the time and energy you have for more work (disponibilidade)"
+        },
+        {
+          "termo": "blocker",
+          "definicao": "something that stops progress (impedimento)"
+        },
+        {
+          "termo": "quick win",
+          "definicao": "a fast, easy improvement (vitória rápida)"
+        }
+      ]
+    },
+    {
+      "id": "6.3",
+      "modulo": 6,
+      "titulo": "Discordar e renegociar prazo na reunião",
+      "titulo_en": "Pushing Back in a Meeting",
+      "arquivo": "aulas/6.3.md",
+      "objetivo": "Discordar de um prazo irreal com diplomacia e dados, propor alternativas e sair da reunião com uma decisão realista.",
+      "cenario": "Reunião de planejamento: Sarah Collins, líder de produto, quer a nova função de relatórios em duas semanas para a demo de um cliente grande. Pela estimativa do time são cinco, e no fim entra o diretor James Ortiz.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Tomar a palavra"
+        },
+        {
+          "id": "m2",
+          "titulo": "Risco com dado"
+        },
+        {
+          "id": "m3",
+          "titulo": "Alternativas"
+        },
+        {
+          "id": "m4",
+          "titulo": "Firmeza sob pressão"
+        },
+        {
+          "id": "m5",
+          "titulo": "Decisão e próximos passos"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "timeline",
+          "definicao": "the schedule of when things happen (cronograma)"
+        },
+        {
+          "termo": "estimate",
+          "definicao": "an approximate calculation (estimativa)"
+        },
+        {
+          "termo": "scope",
+          "definicao": "what a piece of work includes and leaves out (escopo)"
+        },
+        {
+          "termo": "de-scope",
+          "definicao": "to remove items from a project's scope (reduzir o escopo)"
+        },
+        {
+          "termo": "demo-ready",
+          "definicao": "good enough to show in a demo (pronto para demonstrar)"
+        },
+        {
+          "termo": "trade-off",
+          "definicao": "giving up one thing to get another (troca, custo-benefício)"
+        },
+        {
+          "termo": "risk",
+          "definicao": "something that could go wrong (risco)"
+        },
+        {
+          "termo": "dependency",
+          "definicao": "something you need from another team first (dependência)"
+        },
+        {
+          "termo": "bottleneck",
+          "definicao": "the point that slows everything down (gargalo)"
+        },
+        {
+          "termo": "push back",
+          "definicao": "to resist or disagree with a request (questionar, contestar)"
+        },
+        {
+          "termo": "realistic",
+          "definicao": "possible in practice (realista)"
+        },
+        {
+          "termo": "commit to",
+          "definicao": "to promise to do something (comprometer-se com)"
+        },
+        {
+          "termo": "cut corners",
+          "definicao": "to do something badly or skip steps to save time (pular etapas)"
+        },
+        {
+          "termo": "buy-in",
+          "definicao": "agreement and support from others (adesão, apoio)"
+        }
+      ]
+    },
+    {
+      "id": "6.4",
+      "modulo": 6,
+      "titulo": "Cliente irritado ao telefone",
+      "titulo_en": "The Upset Client",
+      "arquivo": "aulas/6.4.md",
+      "objetivo": "Acalmar um cliente furioso, dar uma má notícia com honestidade, propor uma solução temporária e salvar a relação.",
+      "cenario": "Nove da manhã de segunda: Greg Thompson, diretor de operações de uma rede de academias, liga furioso porque a integração da sua empresa caiu e o check-in falhou em quarenta unidades. A correção definitiva só sai na quarta.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Acolher"
+        },
+        {
+          "id": "m2",
+          "titulo": "Diagnóstico"
+        },
+        {
+          "id": "m3",
+          "titulo": "Dar a má notícia"
+        },
+        {
+          "id": "m4",
+          "titulo": "Mitigação"
+        },
+        {
+          "id": "m5",
+          "titulo": "Fechamento"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "disruption",
+          "definicao": "an interruption that causes problems (transtorno, interrupção)"
+        },
+        {
+          "termo": "outage",
+          "definicao": "a period when a service is down (queda, indisponibilidade)"
+        },
+        {
+          "termo": "went down",
+          "definicao": "stopped working, said of a system (caiu)"
+        },
+        {
+          "termo": "root cause",
+          "definicao": "the real origin of a problem (causa raiz)"
+        },
+        {
+          "termo": "workaround",
+          "definicao": "a temporary way around a problem (solução de contorno)"
+        },
+        {
+          "termo": "in the meantime",
+          "definicao": "until then (enquanto isso)"
+        },
+        {
+          "termo": "keep you posted",
+          "definicao": "to keep you informed (te manter informado)"
+        },
+        {
+          "termo": "escalate",
+          "definicao": "to take a problem to someone more senior (escalar)"
+        },
+        {
+          "termo": "SLA",
+          "definicao": "service level agreement, the service standard you promised (acordo de nível de serviço)"
+        },
+        {
+          "termo": "service credit",
+          "definicao": "a discount given when the SLA isn't met (crédito por falha no serviço)"
+        },
+        {
+          "termo": "follow up",
+          "definicao": "to contact someone again later (dar retorno)"
+        },
+        {
+          "termo": "sort it out",
+          "definicao": "to fix the problem (resolver)"
+        },
+        {
+          "termo": "own the issue",
+          "definicao": "to take responsibility for solving it (assumir o problema)"
+        },
+        {
+          "termo": "accountability",
+          "definicao": "being answerable for results (responsabilização)"
+        }
+      ]
+    },
+    {
+      "id": "6.5",
+      "modulo": 6,
+      "titulo": "Networking em conferência",
+      "titulo_en": "Networking at a Conference",
+      "arquivo": "aulas/6.5.md",
+      "objetivo": "Abrir uma conversa com alguém importante, criar conexão, fazer um pitch na medida, conseguir um próximo passo sem pedir emprego e sair com elegância.",
+      "cenario": "Intervalo do café na DataConf Europe, em Amsterdã. Nadia Hassan, VP de Engenharia de uma scale-up de logística, acabou de palestrar e está sozinha por dois minutos; depois ela apresenta você a Ollie, fundador de uma startup.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Abrir a conversa"
+        },
+        {
+          "id": "m2",
+          "titulo": "Pitch"
+        },
+        {
+          "id": "m3",
+          "titulo": "Ponto em comum"
+        },
+        {
+          "id": "m4",
+          "titulo": "Próximo passo"
+        },
+        {
+          "id": "m5",
+          "titulo": "Reapresentar e sair"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "elevator pitch",
+          "definicao": "who you are and what you do in about thirty seconds (apresentação rápida)"
+        },
+        {
+          "termo": "resonate",
+          "definicao": "to feel relevant or familiar to you (fazer sentido para você)"
+        },
+        {
+          "termo": "pick someone's brain",
+          "definicao": "to ask an expert for advice informally (trocar uma ideia, pedir conselhos)"
+        },
+        {
+          "termo": "connect on LinkedIn",
+          "definicao": "to add someone to your LinkedIn network (conectar no LinkedIn)"
+        },
+        {
+          "termo": "reach out",
+          "definicao": "to contact someone (entrar em contato)"
+        },
+        {
+          "termo": "follow up",
+          "definicao": "to contact someone again later (dar retorno)"
+        },
+        {
+          "termo": "scale-up",
+          "definicao": "a startup that's growing fast (scale-up)"
+        },
+        {
+          "termo": "in the same boat",
+          "definicao": "in the same situation (no mesmo barco)"
+        },
+        {
+          "termo": "takeaway",
+          "definicao": "the main point to remember (principal lição)"
+        },
+        {
+          "termo": "keynote",
+          "definicao": "the main talk at a conference (palestra principal)"
+        },
+        {
+          "termo": "mingle",
+          "definicao": "to move around talking to different people (circular, socializar)"
+        },
+        {
+          "termo": "small world",
+          "definicao": "said when you find an unexpected connection (mundo pequeno)"
+        },
+        {
+          "termo": "I won't keep you",
+          "definicao": "a polite way to end a conversation (não vou te segurar)"
+        },
+        {
+          "termo": "warm intro",
+          "definicao": "an introduction through someone you both know (apresentação por um conhecido)"
+        }
+      ]
+    },
+    {
+      "id": "6.6",
+      "modulo": 6,
+      "titulo": "Apresentação de status com perguntas difíceis",
+      "titulo_en": "Project Update with Tough Q&A",
+      "arquivo": "aulas/6.6.md",
+      "objetivo": "Apresentar o status de um projeto atrasado com estrutura e transparência, responder a perguntas difíceis e sair com a decisão de que precisa.",
+      "cenario": "Comitê mensal por vídeo: o projeto está duas semanas atrasado e 10% acima do orçamento, mas o piloto com três clientes foi muito bem. Na plateia, a CFO Linda Park, o diretor de vendas Marco Bellini e o CTO Ahmed Rahman.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Roteiro e mensagem principal"
+        },
+        {
+          "id": "m2",
+          "titulo": "Status transparente"
+        },
+        {
+          "id": "m3",
+          "titulo": "Pergunta de custo"
+        },
+        {
+          "id": "m4",
+          "titulo": "Pergunta dura ou sem resposta"
+        },
+        {
+          "id": "m5",
+          "titulo": "Pedido e fecho"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "headline",
+          "definicao": "the single most important message (mensagem principal)"
+        },
+        {
+          "termo": "status update",
+          "definicao": "a report on progress (atualização de status)"
+        },
+        {
+          "termo": "on track",
+          "definicao": "progressing as planned (dentro do previsto)"
+        },
+        {
+          "termo": "behind schedule",
+          "definicao": "later than planned (atrasado)"
+        },
+        {
+          "termo": "over budget",
+          "definicao": "costing more than planned (acima do orçamento)"
+        },
+        {
+          "termo": "milestone",
+          "definicao": "a key point in a project (marco)"
+        },
+        {
+          "termo": "risk mitigation",
+          "definicao": "actions that reduce a risk (mitigação de riscos)"
+        },
+        {
+          "termo": "pilot",
+          "definicao": "a small trial before the full launch (piloto)"
+        },
+        {
+          "termo": "rollout",
+          "definicao": "the gradual launch to everyone (implantação)"
+        },
+        {
+          "termo": "contingency",
+          "definicao": "a plan or money set aside for problems (contingência)"
+        },
+        {
+          "termo": "the ask",
+          "definicao": "what you're requesting from the audience (o pedido)"
+        },
+        {
+          "termo": "sign-off",
+          "definicao": "formal approval (aprovação)"
+        },
+        {
+          "termo": "KPI",
+          "definicao": "key performance indicator (indicador-chave de desempenho)"
+        },
+        {
+          "termo": "takeaway",
+          "definicao": "the main point to remember (principal lição)"
+        },
+        {
+          "termo": "end of day",
+          "definicao": "by the end of today's working day, EOD (até o fim do dia)"
+        }
+      ]
+    },
+    {
+      "id": "7.1",
+      "modulo": 7,
+      "titulo": "Podcast: a sua trajetória",
+      "titulo_en": "Podcast: Your Story",
+      "arquivo": "aulas/7.1.md",
+      "objetivo": "Mostrar numa conversa tudo o que destravou: apresentar-se, narrar, opinar, levantar hipóteses, refletir e lidar com o inesperado.",
+      "cenario": "Sam Whitaker, o parceiro da aula 1.1, voltou de Salvador e agora tem um podcast sobre pessoas que vivem entre línguas. Ele convida você para um episódio de vinte minutos, que termina com uma mensagem para o você da primeira conversa.",
+      "milestones": [
+        {
+          "id": "m1",
+          "titulo": "Apresentação de convidado"
+        },
+        {
+          "id": "m2",
+          "titulo": "História"
+        },
+        {
+          "id": "m3",
+          "titulo": "Opinião sob contraponto"
+        },
+        {
+          "id": "m4",
+          "titulo": "Pergunta-surpresa"
+        },
+        {
+          "id": "m5",
+          "titulo": "Reflexão e conselho"
+        },
+        {
+          "id": "m6",
+          "titulo": "Mensagem ao você da aula 1.1"
+        }
+      ],
+      "palavras": [
+        {
+          "termo": "used to",
+          "definicao": "describes past habits or states that stopped (costumava)"
+        },
+        {
+          "termo": "get over",
+          "definicao": "to recover from or overcome something (superar)"
+        },
+        {
+          "termo": "comfort zone",
+          "definicao": "where things feel easy and safe (zona de conforto)"
+        },
+        {
+          "termo": "turning point",
+          "definicao": "the moment when things changed (ponto de virada)"
+        },
+        {
+          "termo": "breakthrough",
+          "definicao": "sudden, important progress (grande avanço)"
+        },
+        {
+          "termo": "self-conscious",
+          "definicao": "nervous about how others see you (inseguro, constrangido)"
+        },
+        {
+          "termo": "trial and error",
+          "definicao": "learning by trying and failing (tentativa e erro)"
+        },
+        {
+          "termo": "mindset",
+          "definicao": "a way of thinking (mentalidade)"
+        },
+        {
+          "termo": "it paid off",
+          "definicao": "the effort brought good results (deu resultado)"
+        },
+        {
+          "termo": "keep at it",
+          "definicao": "to keep trying (não desistir)"
+        },
+        {
+          "termo": "in hindsight",
+          "definicao": "looking back now (em retrospecto)"
+        },
+        {
+          "termo": "hot seat",
+          "definicao": "the position of answering tough questions (berlinda)"
+        },
+        {
+          "termo": "rapid-fire",
+          "definicao": "quick questions one after another (bate-bola)"
+        }
+      ]
+    }
+  ]
+}
