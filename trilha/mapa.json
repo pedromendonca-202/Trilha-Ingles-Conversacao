@@ -70,7 +70,7 @@
       "palavras": [
         {
           "termo": "I'm based in",
-          "definicao": "where you live or work from, at least for now (eu moro em, trabalho de)"
+          "definicao": "where you live or work from, at least for now (moro em, trabalho a partir de)"
         },
         {
           "termo": "day-to-day",
@@ -117,7 +117,7 @@
     {
       "id": "2.1",
       "modulo": 2,
-      "titulo": "O vizinho e o pacote trocado",
+      "titulo": "A vizinha e o pacote trocado",
       "titulo_en": "The Package Mix-up",
       "arquivo": "aulas/2.1.md",
       "objetivo": "Agradecer, causar boa impressão numa primeira conversa com uma vizinha, pedir dicas do bairro e encerrar com educação.",
@@ -287,11 +287,11 @@
     {
       "id": "2.3",
       "modulo": 2,
-      "titulo": "Devolução sem nota fiscal",
+      "titulo": "Devolução sem recibo",
       "titulo_en": "No Receipt, No Problem?",
       "arquivo": "aulas/2.3.md",
       "objetivo": "Conseguir reembolso ou troca de um produto com defeito sem o recibo, com cortesia britânica e sem desistir na primeira negativa.",
-      "cenario": "Loja de departamento Hartley & Finch, na Oxford Street, em Londres. O zíper da jaqueta de £120 quebrou no segundo uso, o recibo sumiu, e a atendente Priya segue a política à risca.",
+      "cenario": "Loja de departamento Hartley & Finch, na Oxford Street, em Londres. O zíper da jaqueta de £120 quebrou no segundo uso, o recibo sumiu, e a atendente Megan segue a política à risca.",
       "milestones": [
         {
           "id": "m1",
@@ -376,7 +376,7 @@
       "titulo_en": "Booking by Phone",
       "arquivo": "aulas/2.4.md",
       "objetivo": "Marcar por telefone o horário mais cedo possível, passar seus dados com clareza e entender quanto vai pagar.",
-      "cenario": "Ligação para a Lakeshore Family Dental, em Toronto, depois de lascar um dente. A recepcionista Denise atende várias linhas e fala rápido; não há nenhum apoio visual.",
+      "cenario": "Ligação para a Quayside Family Dental, em Toronto, depois de lascar um dente. A recepcionista Denise atende várias linhas e fala rápido; não há nenhum apoio visual.",
       "milestones": [
         {
           "id": "m1",
@@ -434,7 +434,7 @@
         },
         {
           "termo": "co-pay",
-          "definicao": "the fixed part of the cost you pay yourself (coparticipação)"
+          "definicao": "the part of the cost you pay yourself after insurance, a fixed amount or a percentage (coparticipação)"
         },
         {
           "termo": "insurance provider",
@@ -697,7 +697,7 @@
         },
         {
           "termo": "eTA",
-          "definicao": "Canada's Electronic Travel Authorization for visa-exempt visitors (autorização eletrônica de viagem)"
+          "definicao": "Canada's Electronic Travel Authorization, for visa-exempt visitors and some others, like Brazilians with a US visa (autorização eletrônica de viagem)"
         },
         {
           "termo": "secondary inspection",
@@ -716,7 +716,7 @@
       "titulo_en": "Missed Connection at O'Hare",
       "arquivo": "aulas/3.2.md",
       "objetivo": "Remarcar um voo perdido para chegar a tempo de um compromisso, saber onde está a mala e pedir o apoio a que você tem direito.",
-      "cenario": "O voo de São Paulo atrasou duas horas e você perdeu a conexão para Denver, onde é padrinho num casamento amanhã às dez. O agente Marcus, da North Star Airlines, está no fim de um turno de doze horas.",
+      "cenario": "O voo de São Paulo atrasou duas horas e você perdeu a conexão para Denver, onde você é padrinho ou madrinha num casamento amanhã às dez. O agente Marcus, da Lakeline Airlines, está no fim de um turno de doze horas.",
       "milestones": [
         {
           "id": "m1",
@@ -804,8 +804,8 @@
       "titulo": "Bagagem extraviada",
       "titulo_en": "Lost Luggage at Heathrow",
       "arquivo": "aulas/3.3.md",
-      "objetivo": "Registrar a mala extraviada corretamente, garantir a entrega a tempo e saber o que pode comprar com reembolso.",
-      "cenario": "Balcão de bagagens do Terminal 5 de Heathrow. A sua mala, com a roupa para um casamento em Oxford no sábado, não apareceu na esteira, e a atendente Sophie segue o formulário.",
+      "objetivo": "Registrar a mala extraviada corretamente, garantir a entrega a tempo e saber o que pode comprar agora e pedir reembolso depois.",
+      "cenario": "Balcão de bagagens do Terminal 5 de Heathrow. A sua mala, com a roupa para a formatura de um amigo em Oxford no sábado, não apareceu na esteira, e a atendente Sophie segue o formulário.",
       "milestones": [
         {
           "id": "m1",
@@ -894,7 +894,7 @@
       "titulo_en": "The Room Isn't Right",
       "arquivo": "aulas/3.4.md",
       "objetivo": "Conseguir uma solução decente para a noite e uma compensação justa depois de um overbooking, sem perder a cortesia.",
-      "cenario": "Onze da noite na recepção do The Royal Mile Inn, em Edimburgo, em pleno Fringe Festival. O quarto duplo que você pagou antecipado foi vendido duas vezes, e o recepcionista Callum só oferece um quarto sem janela no subsolo.",
+      "cenario": "Onze da noite na recepção do The Royal Mile Inn, em Edimburgo, em pleno Fringe Festival. O quarto duplo que você pagou adiantado foi vendido duas vezes, e o recepcionista Callum só oferece um quarto sem janela no subsolo.",
       "milestones": [
         {
           "id": "m1",
@@ -979,7 +979,7 @@
       "titulo_en": "Urgent Care in New York",
       "arquivo": "aulas/3.5.md",
       "objetivo": "Descrever sintomas com precisão, receber um tratamento seguro para a sua alergia, entender as instruções e garantir a documentação para o seguro.",
-      "cenario": "Terceiro dia de férias no Brooklyn, com dor de garganta, febre e uma vermelhidão no braço. A farmacêutica Angela manda você a uma clínica sem agendamento, onde atende o Dr. Okafor; você é alérgico a penicilina.",
+      "cenario": "Terceiro dia de férias no Brooklyn, com dor de garganta, febre e uma vermelhidão no braço. A farmacêutica Angela manda você a uma clínica sem agendamento, onde atende o Dr. Okafor; você tem alergia a penicilina.",
       "milestones": [
         {
           "id": "m1",
@@ -1053,7 +1053,7 @@
         },
         {
           "termo": "co-pay",
-          "definicao": "the fixed part of the cost you pay yourself (coparticipação)"
+          "definicao": "the part of the cost you pay yourself after insurance, a fixed amount or a percentage (coparticipação)"
         },
         {
           "termo": "travel insurance",
@@ -1114,7 +1114,7 @@
         },
         {
           "termo": "liability",
-          "definicao": "cover for damage you cause to other people (seguro contra terceiros)"
+          "definicao": "legal responsibility for damage or injury you cause to others; liability cover pays for it (responsabilidade civil, seguro contra terceiros)"
         },
         {
           "termo": "deductible",
@@ -1335,7 +1335,7 @@
       "titulo_en": "House Rules",
       "arquivo": "aulas/4.3.md",
       "objetivo": "Levantar problemas de convivência sem atacar, ouvir a queixa do outro e sair com um acordo concreto.",
-      "cenario": "Apartamento dividido em Hackney, Londres: a louça do Ben está na pia há quatro dias, a namorada dele praticamente mora lá sem dividir as contas, e a conta de luz veio £180. Você chamou o Ben para conversar na cozinha.",
+      "cenario": "Apartamento dividido em Hackney, Londres: a louça do Ben está na pia há quatro dias, a namorada dele praticamente mora lá sem dividir as contas, e a conta de luz veio de £180. Você chamou o Ben para conversar na cozinha.",
       "milestones": [
         {
           "id": "m1",
@@ -1397,7 +1397,7 @@
         },
         {
           "termo": "make a big deal",
-          "definicao": "to treat something as more serious than it is, \"make a big deal out of it\" (fazer tempestade)"
+          "definicao": "to treat something as more serious than it is, \"make a big deal out of it\" (fazer tempestade em copo d'água)"
         },
         {
           "termo": "on the same page",
@@ -1598,7 +1598,7 @@
       "titulo_en": "Behavioural Interview (STAR)",
       "arquivo": "aulas/5.2.md",
       "objetivo": "Responder a perguntas comportamentais com histórias reais no formato STAR, com a sua ação em primeiro plano e resultados em números.",
-      "cenario": "Videochamada com David Mensah, gerente do time na Northwind. Ele é simpático, mas cava com perguntas de seguimento e não aceita resposta genérica.",
+      "cenario": "Videochamada com David Mensah, chefe da área de analytics da Northwind e gestor da vaga. Ele é simpático, mas cava com perguntas de seguimento e não aceita resposta genérica.",
       "milestones": [
         {
           "id": "m1",
@@ -1954,7 +1954,7 @@
       "titulo_en": "Clarifying a Vague Task",
       "arquivo": "aulas/6.2.md",
       "objetivo": "Sair de uma conversa com um chefe indireto sabendo o escopo, o prazo, o público, o formato e a prioridade da tarefa.",
-      "cenario": "Conversa de quinze minutos com o gerente Mark Davies, britânico, ocupado e indireto, que quer \"alguma coisa\" sobre os cancelamentos de clientes para logo. Você já tem outra entrega na quinta.",
+      "cenario": "Conversa de quinze minutos com Mark Davies, britânico, ocupado e indireto, que chefia o time de clientes do Reino Unido e quer \"alguma coisa\" sobre os cancelamentos de clientes para logo. Você já tem outra entrega na quinta.",
       "milestones": [
         {
           "id": "m1",
@@ -2000,7 +2000,7 @@
         },
         {
           "termo": "first version",
-          "definicao": "an early, simple version, sometimes called an MVP (primeira versão)"
+          "definicao": "an early, simple version to build on (primeira versão)"
         },
         {
           "termo": "scope creep",
@@ -2310,7 +2310,7 @@
       "titulo_en": "Project Update with Tough Q&A",
       "arquivo": "aulas/6.6.md",
       "objetivo": "Apresentar o status de um projeto atrasado com estrutura e transparência, responder a perguntas difíceis e sair com a decisão de que precisa.",
-      "cenario": "Comitê mensal por vídeo: o projeto está duas semanas atrasado e 10% acima do orçamento, mas o piloto com três clientes foi muito bem. Na plateia, a CFO Linda Park, o diretor de vendas Marco Bellini e o CTO Ahmed Rahman.",
+      "cenario": "Comitê mensal por vídeo: o projeto está duas semanas atrasado e 10% acima do orçamento, mas o piloto com três clientes foi muito bem. Na plateia, a CFO Grace Park, o diretor de vendas Marco Bellini e o CTO Ahmed Rahman.",
       "milestones": [
         {
           "id": "m1",
@@ -2330,7 +2330,7 @@
         },
         {
           "id": "m5",
-          "titulo": "Pedido e fecho"
+          "titulo": "Pedido e fechamento"
         }
       ],
       "palavras": [

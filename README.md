@@ -1,6 +1,6 @@
 # Trilha de Inglês: conversação
 
-Conversas de cerca de 30 minutos por voz com o Claude, em cenas reais: um vizinho que bate à porta, a imigração em Toronto, uma recrutadora ao telefone, um cliente furioso. O Claude assume um papel, você conversa de verdade e, no fim, ele sai da cena e diz com precisão o que dá para falar melhor. Não é aula de gramática: é um parceiro de conversa que nunca se cansa.
+Conversas de cerca de 30 minutos por voz com o Claude, em cenas reais: uma vizinha que bate à porta, a imigração em Toronto, uma recrutadora ao telefone, um cliente furioso. O Claude assume um papel, você conversa de verdade e, no fim, ele sai da cena e diz com precisão o que dá para falar melhor. Não é aula de gramática: é um parceiro de conversa que nunca se cansa.
 
 São 28 aulas em 7 módulos, do primeiro papo ao podcast final. O progresso e o feedback de cada aula ficam salvos no site da trilha, onde você vê os seus escorregões, as palavras-chave e o que melhorar.
 
@@ -26,12 +26,12 @@ A configuração se faz uma vez, no computador; as aulas, no celular.
 1. **No site.** Entre em [trilha-aprofundamento.vercel.app](https://trilha-aprofundamento.vercel.app) com o seu convite, abra a trilha Inglês e vá à aba **Comece aqui**. Lá estão o seu token (pessoal, como uma senha), a URL do conector e o texto das instruções.
 2. **Crie um Projeto.** Em [claude.ai](https://claude.ai), pelo computador, crie um Projeto, por exemplo "English Conversation".
 3. **Cole as instruções.** Nas instruções do Projeto, cole o bloco do arquivo [`INSTRUCOES-DO-PROJETO.md`](INSTRUCOES-DO-PROJETO.md) (o mesmo da aba Comece aqui), só o que está entre as linhas `inicio` e `fim`.
-4. **Adicione este repositório ao conhecimento do Projeto** (opcional, recomendado). Antes, conecte a sua conta do GitHub ao Claude; e isso só funciona em Projeto privado (o padrão). No conhecimento do Projeto: **+** → **GitHub** → este repositório → selecione as pastas `tutor/` e `aulas/` → **Add files**. É a reserva para a aula seguir se o conector falhar.
+4. **Adicione este repositório ao conhecimento do Projeto** (opcional, recomendado). Antes, conecte a sua conta do GitHub ao Claude (isso só funciona em Projeto privado, que é o padrão). No conhecimento do Projeto: **+** → **GitHub** → este repositório → selecione as pastas `tutor/` e `aulas/` → **Add files**. É a reserva para a aula seguir se o conector falhar.
 5. **Adicione o conector.** Em [claude.ai/customize/connectors](https://claude.ai/customize/connectors): **Add** → **Add custom connector**.
    - URL: `https://trilha-aprofundamento.vercel.app/api/mcp`
    - Nome: algo como `Trilha Ingles`.
    - Autenticação, de um destes dois jeitos:
-     - **API key**, enviada como `Authorization: Bearer`: cole só o token; o prefixo `Bearer` é posto sozinho.
+     - **API key**, enviada como `Authorization: Bearer`: cole só o token; o prefixo `Bearer` é adicionado automaticamente.
      - **Request headers**: cabeçalho `Authorization`, valor `Bearer <seu token>` (aqui você digita a palavra `Bearer`, um espaço e o token).
    - **Add** e depois **Connect**.
 
@@ -54,7 +54,7 @@ No site, para você ver e revisar:
 - o feedback completo de cada aula: pontos fortes, escorregões (com a frase que você disse, a versão melhor e o porquê), jeitos melhores de dizer, palavras-chave e onde melhorar;
 - as palavras que você pediu no meio da cena.
 
-Nunca a conversa inteira. A transcrição fica só no seu histórico do Claude. O token é pessoal: não cole em chat nenhum e, se vazar, peça outro a quem te convidou.
+A conversa inteira nunca é salva no site: a transcrição fica só no seu histórico do Claude. O token é pessoal: não cole em chat nenhum e, se vazar, peça outro a quem te convidou.
 
 ## As 28 aulas
 
@@ -62,9 +62,9 @@ Nunca a conversa inteira. A transcrição fica só no seu histórico do Claude. 
 - 1.1 · First Call: Language Exchange (primeira conversa com um parceiro de intercâmbio)
 
 **2. Dia a dia**
-- 2.1 · The Package Mix-up (o vizinho e o pacote trocado)
+- 2.1 · The Package Mix-up (a vizinha e o pacote trocado)
 - 2.2 · Dinner at Marlowe's (jantar: alergia, prato errado e conta dividida)
-- 2.3 · No Receipt, No Problem? (devolução sem nota fiscal)
+- 2.3 · No Receipt, No Problem? (devolução sem recibo)
 - 2.4 · Booking by Phone (marcar consulta urgente por telefone)
 - 2.5 · Apartment Viewing (visita a um apartamento para alugar)
 - 2.6 · Weekend Plans (combinar o fim de semana com amigos)
@@ -85,7 +85,7 @@ Nunca a conversa inteira. A transcrição fica só no seu histórico do Claude. 
 
 **5. Entrevista de emprego**
 - 5.1 · Recruiter Phone Screen (triagem com recrutadora)
-- 5.2 · Behavioral Interview (STAR) (entrevista comportamental)
+- 5.2 · Behavioural Interview (STAR) (entrevista comportamental)
 - 5.3 · Walk Me Through It (entrevista final: apresente um projeto)
 - 5.4 · Negotiating the Offer (negociação da proposta)
 
@@ -102,7 +102,7 @@ Nunca a conversa inteira. A transcrição fica só no seu histórico do Claude. 
 
 ## Problemas comuns
 
-- **Aparece um cartão "Allow once" durante a voz.** Toque em **Allow once**. A voz às vezes ignora o "Always allow" nas ferramentas que gravam, e se ninguém tocar o cartão some e aquele salvamento se perde. Os marcos são cumulativos, então o próximo salvamento cobre o que se perdeu.
+- **Aparece um cartão "Allow once" durante a voz.** Toque em **Allow once**. A voz às vezes ignora o "Always allow" nas ferramentas que gravam, e se ninguém tocar o cartão some e aquele salvamento se perde. Os salvamentos se somam, então o próximo cobre o que se perdeu.
 - **O feedback não foi salvo.** O Claude avisa e pede para, ao sair da voz, você digitar *save* no chat; no texto, o "Always allow" funciona e ele tenta de novo.
 - **A voz não usa as ferramentas** (não sabe quem você é nem onde parou). Saia da voz, confira em **+** → **Connectors** se o conector está ligado nesse chat e volte à voz. Se continuar, abra um chat novo no Projeto. Sem o conector, a aula segue pelo conhecimento do Projeto, mas o progresso daquela conversa não é salvo.
 - **A voz não abre dentro do Projeto.** Tente desligar a memória do Claude antes de tocar no botão de voz.
