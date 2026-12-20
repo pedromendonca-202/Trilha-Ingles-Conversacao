@@ -7,7 +7,7 @@ import { join } from 'node:path'
 import { test } from 'node:test'
 import { fileURLToPath } from 'node:url'
 
-import { SECOES, validar } from './validar.mjs'
+import { SECOES, TAMANHO, validar } from './validar.mjs'
 
 const SCRIPT = fileURLToPath(new URL('./validar.mjs', import.meta.url))
 const RAIZ_REPO = fileURLToPath(new URL('..', import.meta.url))
@@ -214,4 +214,15 @@ test('o conteúdo deste repositório passa em modo parcial', () => {
   const r = validar(RAIZ_REPO, { parcial: true })
   assert.deepEqual(r.erros, [])
   assert.equal(r.total, 28)
+})
+
+test('tamanho da aula: aviso só fora de 700..1450 palavras', () => {
+  assert.equal(TAMANHO.max, 1450)
+  const base = aula()
+  const n = base.split(/\s+/).filter(Boolean).length
+  const comPalavras = (total) => base + '\n' + Array(total - n).fill('word').join(' ')
+  const dentro = rodar({ aulas: { '1.1': comPalavras(1450) } })
+  assert.deepEqual(dentro.avisos, [])
+  const fora = rodar({ aulas: { '1.1': comPalavras(1451) } })
+  assert.ok(fora.avisos.some((a) => a.includes('1451 palavras')), fora.avisos.join(' | '))
 })

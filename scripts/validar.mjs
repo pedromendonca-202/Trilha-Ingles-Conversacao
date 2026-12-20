@@ -11,7 +11,7 @@ export const SECOES = ['Scene', 'Your role', "Learner's role", 'Opening', 'Miles
 export const ID_AULA = /^\d\.\d{1,2}$/
 export const MARCOS = { min: 4, max: 6 }
 export const PALAVRAS = { min: 8, max: 15 }
-export const TAMANHO = { min: 700, max: 1300 }
+export const TAMANHO = { min: 700, max: 1450 }
 
 const texto = (v) => typeof v === 'string' && v.trim() !== ''
 
